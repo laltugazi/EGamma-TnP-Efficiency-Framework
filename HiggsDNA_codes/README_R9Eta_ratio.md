@@ -4,7 +4,7 @@ Computes the 2D normalized density ratio (`GGH / DY`) in photon $R_9$ vs. $|\eta
 
 ## Prerequisites
 
-* Python 3 (tested on CERN `lxplus` with headless plotting via the `Agg` backend)
+* Python 3 
 * Required Python packages:
   ```bash
   pip install uproot awkward numpy hist matplotlib

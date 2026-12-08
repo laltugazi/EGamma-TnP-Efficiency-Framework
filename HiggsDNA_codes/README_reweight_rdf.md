@@ -2,11 +2,6 @@
 
 Applies the 2D `R9_vs_eta` reweighting histogram to a Tag-and-Probe ROOT ntuple using multi-threaded `ROOT.RDataFrame` (`ROOT.EnableImplicitMT()`) and JIT-compiled C++ bin lookup. Produces a new ROOT file containing all original branches plus a `weight_new` branch.
 
-## Prerequisites
-
-* ROOT 6 with PyROOT enabled (e.g., via CMSSW `cmsenv` or an LCG release on `lxplus` / HTCondor)
-* Standard Python libraries: `argparse`, `os`
-* Valid grid proxy (`voms-proxy-init --voms cms`) if streaming inputs from `/eos/cms/` via XRootD
 
 ## Input Requirements
 
