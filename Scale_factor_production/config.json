@@ -1,0 +1,96 @@
+{
+  "output_dir": "/eos/user/l/lgazi/SF_production/SF_module/2024_lowMass/",
+  "results_filename": "Low_2024_presel.txt",
+  "luminosity": "108.9 fb^{-1}",
+  "energy": "13.6 TeV",
+  "plot_limits": {
+    "x_min": 16,
+    "x_max": 200,
+    "eff_y_min": 0.85,
+    "eff_y_max": 1.1,
+    "sf_y_min": 0.9,
+    "sf_y_max": 1.2
+  },
+  "categories": {
+    "EBHR9": {
+      "files": [
+        "/eos/user/l/lgazi/Analysis_2022/LowHggAnalysis/Preselection/CMSSW_10_6_8/src/presel-looseidmva-efficiency-hgg/2024_LowMass_SF_fineBinning/TnP_SF_passingPresel_EB_HighR9/passingPresel/Effi_Preselection.txt",
+        "/eos/home-l/lgazi/CMSSW_10_6_8/src/presel-looseidmva-efficiency-hgg/2024_Preselection_Low/TnP_SF_passingPresel_EB_HighR9_EtaR9/passingPresel/Effi_Preselection.txt",
+        "/eos/home-l/lgazi/CMSSW_10_6_8/src/presel-looseidmva-efficiency-hgg/2024_Preselection_Low/TnP_SF_passingPresel_EB_HighR9_EtaR9/passingPresel/Effi_Preselection.txt"
+      ],
+      "R9_label": [
+        0.85,
+        999.0
+      ],
+      "PT_bins": [
+        18.0,
+        35.0,
+        43.0,
+        47.0,
+        55.0,
+        65.0,
+        85.0,
+        200.0
+      ]
+    },
+    "EBLR9": {
+      "files": [
+        "/eos/user/l/lgazi/Analysis_2022/LowHggAnalysis/Preselection/CMSSW_10_6_8/src/presel-looseidmva-efficiency-hgg/2024_LowMass_SF/TnP_SF_passingPresel_EB_LowR9/passingPresel/Effi_Preselection.txt",
+        "/eos/home-l/lgazi/CMSSW_10_6_8/src/presel-looseidmva-efficiency-hgg/2024_Preselection_Low/TnP_SF_passingPresel_EB_LowR9_EtaR9/passingPresel/Effi_Preselection.txt",
+        "/eos/home-l/lgazi/CMSSW_10_6_8/src/presel-looseidmva-efficiency-hgg/2024_Preselection_Low/TnP_SF_passingPresel_EB_LowR9_EtaR9/passingPresel/Effi_Preselection.txt"
+      ],
+      "R9_label": [
+        0.5,
+        0.85
+      ],
+      "PT_bins": [
+        18.0,
+        35.0,
+        43.0,
+        47.0,
+        60.0,
+        80.0,
+        200.0
+      ]
+    },
+    "EEHR9": {
+      "files": [
+        "/eos/user/l/lgazi/Analysis_2022/LowHggAnalysis/Preselection/CMSSW_10_6_8/src/presel-looseidmva-efficiency-hgg/2024_LowMass_SF_fineBinning/TnP_SF_passingPresel_EE_HighR9_v2/passingPresel/Effi_Preselection.txt",
+        "/eos/home-l/lgazi/CMSSW_10_6_8/src/presel-looseidmva-efficiency-hgg/2024_Preselection_Low/TnP_SF_passingPresel_EE_HighR9_eta/passingPresel/Effi_Preselection.txt",
+        "/eos/home-l/lgazi/CMSSW_10_6_8/src/presel-looseidmva-efficiency-hgg/2024_Preselection_Low/TnP_SF_passingPresel_EE_HighR9_eta/passingPresel/Effi_Preselection.txt"
+      ],
+      "R9_label": [
+        0.9,
+        999.0
+      ],
+      "PT_bins": [
+        18.0,
+        35.0,
+        43.0,
+        47.0,
+        60.0,
+        80.0,
+        200.0
+      ]
+    },
+    "EELR9": {
+      "files": [
+        "/eos/user/l/lgazi/Analysis_2022/LowHggAnalysis/Preselection/CMSSW_10_6_8/src/presel-looseidmva-efficiency-hgg/2025_ST_SF/TnP_passingIDMVA0p7_EE_LowR9/passingIDMVA/Effi_Preselection.txt",
+        "/eos/user/l/lgazi/CMSSW_10_6_8/src/presel-looseidmva-efficiency-hgg/2025_Preselection_ST/TnP_passingIDMVA0p7_EtaR9_EE_LowR9/passingIDMVA/Effi_Preselection.txt",
+        "/eos/user/l/lgazi/CMSSW_10_6_8/src/presel-looseidmva-efficiency-hgg/2025_Preselection_ST/TnP_passingIDMVA0p7_EtaR9_EE_LowR9/passingIDMVA/Effi_Preselection.txt"
+      ],
+      "R9_label": [
+        0.8,
+        0.9
+      ],
+      "PT_bins": [
+        25.0,
+        38.0,
+        43.0,
+        50.0,
+        65.0,
+        200.0
+      ]
+    }
+  }
+}
